@@ -644,37 +644,42 @@
       </div>
 
       <div class="projects-grid">
-        <!-- Project 1: Web System Telemetry -->
+        <!-- Project 1: Offline AI Platform -->
         <div class="project-card">
           <div class="project-badge-bar">
-            <span class="project-badge github">Telemetry &amp; Observability</span>
-            <span class="tech-pill">Dockerized</span>
+            <span class="project-badge github">Local AI &amp; Cloud-Native</span>
+            <span class="tech-pill">Self-Hosted</span>
           </div>
-          <h3 class="project-title">Flask Web System Telemetry &amp; Linux Health Dashboard</h3>
+          <h3 class="project-title">Offline AI Platform &amp; Local LLM Stack</h3>
           <p class="project-desc">
-            A lightweight, real-time Linux infrastructure observability agent containerized with Docker. Captures kernel OS metrics, CPU core utilization, memory thresholds, and hardware thermal sensors.
+            Private, ChatGPT-style offline AI platform engineered for 2 vCPU / 4 GB RAM without a GPU. Runs local LLMs (TinyLlama &amp; Qwen2.5) via Ollama with FastAPI, React, PostgreSQL, ChromaDB RAG, and automated CI/CD.
           </p>
           <div class="project-tech-pills">
-            <span class="tech-pill">Python 3</span>
-            <span class="tech-pill">Flask</span>
+            <span class="tech-pill">FastAPI</span>
+            <span class="tech-pill">React &amp; TS</span>
+            <span class="tech-pill">Ollama</span>
             <span class="tech-pill">Docker</span>
-            <span class="tech-pill">Linux Sensors</span>
-            <span class="tech-pill">REST API</span>
+            <span class="tech-pill">Kubernetes</span>
+            <span class="tech-pill">Prometheus</span>
           </div>
           <ul class="project-features-list">
-            <li><span class="feature-check">✅</span> Real-time kernel OS metrics &amp; CPU core temperature tracking</li>
-            <li><span class="feature-check">✅</span> Lightweight zero-dependency containerized microservice</li>
-            <li><span class="feature-check">✅</span> Proactive memory threshold &amp; storage exhaustion alerts</li>
+            <li><span class="feature-check">✅</span> Streaming SSE chat UI with local TinyLlama &amp; Qwen2.5 model switching</li>
+            <li><span class="feature-check">✅</span> ChromaDB document RAG, HS256 JWT/RBAC auth &amp; PostgreSQL persistence</li>
+            <li><span class="feature-check">✅</span> Non-root Docker, Kustomize Kubernetes &amp; Prometheus/Grafana monitoring</li>
           </ul>
           <div class="project-actions">
-            <a href="https://github.com/aishwar2/aishwar2-web-system-monitoring" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
+            <a href="https://github.com/aishwar2/offline-ai-platform" target="_blank" rel="noopener noreferrer" class="btn btn-primary btn-sm">
               <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
                 <path d="M9 19c-5 1.5-5-2.5-7-3m14 6v-3.87a3.37 3.37 0 0 0-.94-2.61c3.14-.35 6.44-1.54 6.44-7A5.44 5.44 0 0 0 20 4.77 5.07 5.07 0 0 0 19.91 1S18.73.65 16 2.48a13.38 13.38 0 0 0-7 0C6.27.65 5.09 1 5.09 1A5.07 5.07 0 0 0 5 4.77a5.44 5.44 0 0 0-1.5 3.78c0 5.42 3.3 6.61 6.44 7A3.37 3.37 0 0 0 9 18.13V22"></path>
               </svg>
               <span>View Code</span>
             </a>
-            <a href="https://github.com/aishwar2/aishwar2-web-system-monitoring#readme" target="_blank" rel="noopener noreferrer" class="btn btn-outline btn-sm">
-              <span>Learn More</span>
+            <a href="https://aishwar2.github.io/offline-ai-platform/" target="_blank" rel="noopener noreferrer" class="btn btn-accent btn-sm" title="Open Live Offline AI Platform Demo">
+              <svg width="15" height="15" viewBox="0 0 24 24" fill="none" stroke="currentColor" stroke-width="2">
+                <circle cx="12" cy="12" r="10"></circle>
+                <polygon points="10 8 16 12 10 16 10 8"></polygon>
+              </svg>
+              <span>Live Demo</span>
             </a>
           </div>
         </div>
