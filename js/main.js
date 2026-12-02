@@ -159,7 +159,7 @@ function initNavigation() {
    Interactive Sysadmin Terminal
    -------------------------------------------------------------------------- */
 const terminalResponses = {
-  uptime: ` 20:05:00 up 6+ years, 250+ enterprise nodes active
+  uptime: ` 20:05:00 up 6+ years, 350+ enterprise nodes active
  Status: 100% operational | Incidents: 0 unhandled
  SLA Compliance: 99.99% across financial trading platforms`,
 
@@ -175,7 +175,7 @@ const terminalResponses = {
  Active DB Fleet: 25+ production databases operating normal`,
 
   rhel: `[leapp upgrade --target 8.10 --status]
- Migration Status: Completed across 250+ RHEL instances
+ Migration Status: Completed across 350+ RHEL instances
  Strategy: Leapp in-place utility with Red Hat Satellite orchestration
  Unplanned Downtime: 0 minutes | Rollback occurrences: 0`,
 
@@ -185,18 +185,18 @@ const terminalResponses = {
  Storage: LVM volume groups & SAN snapshot sync verified`,
 
   skills: `[cat /etc/sysconfig/competencies]
- LINUX   : RHEL (7/8/9), Rocky Linux, Ubuntu, Onload, Leapp, Satellite, sysctl
- DB      : MySQL 8.4/9.7, GTID Replication, EXPLAIN Tuning, XtraBackup, PITR
- CLOUD   : AWS (EC2, S3, IAM, VPC, CloudWatch, SSM), VMware, Nutanix
- AUTOMATE: Bash Scripting, Ansible, Ansible Vault, Cron, Git
- TRIAGE  : Nagios Core/XI, Grafana, systemd, journalctl, RCA, 24x7 On-call`,
+ LINUX   : RHEL (7/8/9), Rocky Linux, Ubuntu, Onload, NUMA, Leapp, Satellite
+ DB      : MySQL 8.4/9.7, PostgreSQL, GTID Replication, EXPLAIN, XtraBackup, Veeam
+ CLOUD   : AWS (EC2, S3, IAM, VPC, SSM), Docker, Kubernetes, GitHub Actions
+ AUTOMATE: Bash Scripting, Ansible, Ansible Vault, LVM, Dell Storage, Git
+ TRIAGE  : Nagios Core/XI, Prometheus, Grafana, systemd, journalctl, L2/L3 RCA`,
 
   contact: `[cat /etc/motd/contact_info]
  Name    : Aishwar Yadav
- Title   : Application Support Engineer – Linux & MySQL
+ Title   : Senior Application Support Engineer – Linux, MySQL & Cloud
  Email   : aishwar253@outlook.com
  Phone   : +91 8691 805492
- Location: Mumbai, Maharashtra, India
+ Location: Thane, Maharashtra, India
  LinkedIn: https://www.linkedin.com/in/aishwaryadav/
  GitHub  : github.com/aishwar2`
 };
