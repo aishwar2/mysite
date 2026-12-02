@@ -12,6 +12,7 @@ document.addEventListener('DOMContentLoaded', () => {
   initBackToTop();
   initExpandableExperience();
   initProjectDetails();
+  initScrollReveal();
 });
 
 /* --------------------------------------------------------------------------
@@ -151,7 +152,7 @@ function initNavigation() {
         }
       }
     });
-  });
+  }, { passive: true });
 }
 
 /* --------------------------------------------------------------------------
@@ -547,5 +548,37 @@ function initBackToTop() {
       top: 0,
       behavior: 'smooth'
     });
+  });
+}
+
+/* --------------------------------------------------------------------------
+   Subtle Scroll Reveal for Below-the-Fold Cards
+   -------------------------------------------------------------------------- */
+function initScrollReveal() {
+  const revealTargets = document.querySelectorAll(
+    '.tech-cat-card, .experience-card, .education-banner, .cert-card, .project-card, .contact-info-card, .contact-form-card'
+  );
+  if (!revealTargets.length) return;
+
+  if (!('IntersectionObserver' in window)) {
+    revealTargets.forEach(el => el.classList.add('revealed'));
+    return;
+  }
+
+  const observer = new IntersectionObserver(
+    (entries, obs) => {
+      entries.forEach(entry => {
+        if (entry.isIntersecting) {
+          entry.target.classList.add('revealed');
+          obs.unobserve(entry.target);
+        }
+      });
+    },
+    { threshold: 0.08, rootMargin: '0px 0px -30px 0px' }
+  );
+
+  revealTargets.forEach(el => {
+    el.classList.add('reveal-item');
+    observer.observe(el);
   });
 }
